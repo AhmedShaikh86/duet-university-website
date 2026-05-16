@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dawood University of Engineering & Technology — world-class engineering education in Karachi, Pakistan." />
+  <title>Dawood University of Engineering & Technology</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">DUET</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">
+      <img src="Images/duet_logo-300x227.png" alt="DUET Logo" />
+      <span class="logo-text">DUET</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home"         class="nav-link">Home</a></li>
+      <li><a href="#features"     class="nav-link">About</a></li>
+      <li><a href="#courses"      class="nav-link">Courses</a></li>
+      <li><a href="#experts"      class="nav-link">Faculty</a></li>
+      <li><a href="#registration" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <!-- Dark / Light toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="toggle-track">
+          <span class="toggle-thumb">
+            <i class="fa-solid fa-sun  icon-sun"></i>
+            <i class="fa-solid fa-moon icon-moon"></i>
+          </span>
+        </span>
+      </button>
+      <a href="#registration" class="nav-cta">Apply Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul>
+      <li><a href="#home"         class="mobile-link">Home</a></li>
+      <li><a href="#features"     class="mobile-link">About</a></li>
+      <li><a href="#courses"      class="mobile-link">Courses</a></li>
+      <li><a href="#experts"      class="mobile-link">Faculty</a></li>
+      <li><a href="#registration" class="mobile-link">Contact</a></li>
+      <li><a href="#registration" class="mobile-link cta-mob">Apply Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ======== HERO ======== -->
+  <section id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-star"></i> Ranked #1 Engineering University in Karachi
+      </div>
+      <h1 class="hero-title">
+        Shape Your Future at<br />
+        <span class="accent">Dawood University</span>
+      </h1>
+      <p class="hero-sub">
+        Join thousands of students transforming their careers through world-class engineering
+        education, cutting-edge research, and industry-leading faculty.
+      </p>
+      <div class="hero-btns">
+        <a href="#courses"      class="btn btn-primary"><i class="fa-solid fa-graduation-cap"></i> Explore Courses</a>
+        <a href="#registration" class="btn btn-ghost"><i class="fa-solid fa-circle-play"></i> Apply Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n" data-target="15000">0</span><span class="stat-sfx">+</span><span class="stat-l">Students</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n" data-target="500">0</span><span class="stat-sfx">+</span><span class="stat-l">Faculty Members</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n" data-target="95">0</span><span class="stat-sfx">%</span><span class="stat-l">Placement Rate</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ======== FEATURES ======== -->
+  <section id="features">
+    <div class="sec-header">
+      <span class="sec-tag">Why Choose Us</span>
+      <h2>Excellence in Every Dimension</h2>
+      <p>World-class education with modern facilities, expert faculty, and a proven track record of producing industry-ready graduates.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa fa-graduation-cap"></i></div>
+        <h3>Merit Scholarships</h3>
+        <p>Full and partial scholarships for deserving students based on academic excellence and financial need.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa-solid fa-certificate"></i></div>
+        <h3>HEC Accredited</h3>
+        <p>All programs are HEC and PEC accredited, ensuring your degree is recognized nationally and internationally.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa fa-award"></i></div>
+        <h3>Global Recognition</h3>
+        <p>DUET alumni lead engineering teams, research labs, and startups across 40+ countries worldwide.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa-solid fa-flask"></i></div>
+        <h3>Research Labs</h3>
+        <p>State-of-the-art laboratories with the latest equipment for hands-on learning and breakthrough research.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa-solid fa-handshake"></i></div>
+        <h3>Industry Partnerships</h3>
+        <p>200+ industry partners providing internships, placements, and collaborative research opportunities.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon"><i class="fa-solid fa-globe"></i></div>
+        <h3>Online Learning</h3>
+        <p>Flexible online and hybrid course options to accommodate working professionals and remote students.</p>
+        <a href="#" class="feat-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== COURSES ======== -->
+  <section id="courses">
+    <div class="sec-header">
+      <span class="sec-tag">What We Offer</span>
+      <h2>Our Popular Programs</h2>
+      <p>Choose from a wide range of undergraduate and postgraduate programs designed to meet industry demands.</p>
+    </div>
+    <div class="course-filters">
+      <button class="filter-btn active" data-filter="all">All Programs</button>
+      <button class="filter-btn" data-filter="engineering">Engineering</button>
+      <button class="filter-btn" data-filter="technology">Technology</button>
+      <button class="filter-btn" data-filter="science">Sciences</button>
+    </div>
+    <div class="courses-grid" id="coursesGrid">
+
+      <div class="course-card reveal" data-cat="technology">
+        <div class="c-img"><img src="Images/c1.jpg" alt="Computer Science" loading="lazy" /><span class="c-badge">Most Popular</span></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Technology</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BS Computer Science</h4>
+          <div class="c-rating"><span class="stars">★★★★½</span><span>4.8 (1,240 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 45,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-cat="engineering">
+        <div class="c-img"><img src="Images/c2.jpg" alt="Electrical Engineering" loading="lazy" /><span class="c-badge badge-blue">Accredited</span></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Engineering</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BE Electrical Engineering</h4>
+          <div class="c-rating"><span class="stars">★★★★★</span><span>5.0 (980 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 42,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-cat="engineering">
+        <div class="c-img"><img src="Images/c3.jpg" alt="Civil Engineering" loading="lazy" /></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Engineering</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BE Civil Engineering</h4>
+          <div class="c-rating"><span class="stars">★★★★☆</span><span>4.2 (760 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 40,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-cat="technology">
+        <div class="c-img"><img src="Images/c4.jpg" alt="Software Engineering" loading="lazy" /><span class="c-badge badge-green">New</span></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Technology</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BS Software Engineering</h4>
+          <div class="c-rating"><span class="stars">★★★★½</span><span>4.7 (1,100 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 45,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-cat="engineering">
+        <div class="c-img"><img src="Images/c5.jpg" alt="Mechanical Engineering" loading="lazy" /></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Engineering</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BE Mechanical Engineering</h4>
+          <div class="c-rating"><span class="stars">★★★★☆</span><span>4.3 (850 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 41,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-cat="science">
+        <div class="c-img"><img src="Images/c6.jpg" alt="Applied Sciences" loading="lazy" /></div>
+        <div class="c-body">
+          <div class="c-meta"><span class="c-tag">Sciences</span><span class="c-dur"><i class="fa-regular fa-clock"></i> 4 Years</span></div>
+          <h4>BS Applied Sciences</h4>
+          <div class="c-rating"><span class="stars">★★★★½</span><span>4.5 (620 students)</span></div>
+          <div class="c-footer">
+            <div><span class="price-lbl">Per Semester</span><span class="price">PKR 38,000</span></div>
+            <a href="#registration" class="c-btn">Enroll <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== REGISTRATION ======== -->
+  <section id="registration">
+    <div class="reg-left reveal">
+      <span class="sec-tag light-tag">Limited Seats Available</span>
+      <h2>Register Now &amp; Get <span class="accent">100 Free</span> Online Courses</h2>
+      <p>Don't miss this exclusive opportunity. Admission closes soon — secure your seat at Dawood University today.</p>
+      <div class="countdown">
+        <div class="cd-block"><span class="cd-num" id="cd-days">18</span><span class="cd-lbl">Days</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block"><span class="cd-num" id="cd-hours">00</span><span class="cd-lbl">Hours</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block"><span class="cd-num" id="cd-mins">00</span><span class="cd-lbl">Minutes</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block"><span class="cd-num" id="cd-secs">00</span><span class="cd-lbl">Seconds</span></div>
+      </div>
+      <div class="reg-benefits">
+        <div class="benefit"><i class="fa-solid fa-circle-check"></i> No application fee</div>
+        <div class="benefit"><i class="fa-solid fa-circle-check"></i> Instant confirmation email</div>
+        <div class="benefit"><i class="fa-solid fa-circle-check"></i> Access to 100 free courses</div>
+      </div>
+    </div>
+    <div class="reg-form reveal">
+      <h3>Create Your Free Account</h3>
+      <p class="form-sub">Join 15,000+ students already learning with us</p>
+      <div class="form-group">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="f-name" placeholder="Full Name" autocomplete="name" />
+      </div>
+      <div class="form-group">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="f-email" placeholder="Email Address" autocomplete="email" />
+      </div>
+      <div class="form-group">
+        <i class="fa-solid fa-phone"></i>
+        <input type="tel" id="f-phone" placeholder="Phone Number" autocomplete="tel" />
+      </div>
+      <div class="form-group">
+        <i class="fa-solid fa-book"></i>
+        <select id="f-program">
+          <option value="" disabled selected>Select Program</option>
+          <option>BS Computer Science</option>
+          <option>BE Electrical Engineering</option>
+          <option>BE Civil Engineering</option>
+          <option>BS Software Engineering</option>
+          <option>BE Mechanical Engineering</option>
+          <option>BS Applied Sciences</option>
+        </select>
+      </div>
+      <button class="btn btn-primary full-btn" id="submitBtn">
+        <i class="fa-solid fa-paper-plane"></i> Submit Application
+      </button>
+      <p class="form-note"><i class="fa-solid fa-lock"></i> Your information is secure and will never be shared.</p>
+    </div>
+  </section>
+
+  <!-- ======== FACULTY / EXPERTS ======== -->
+  <section id="experts">
+    <div class="sec-header">
+      <span class="sec-tag">Meet The Team</span>
+      <h2>Our Distinguished Faculty</h2>
+      <p>Learn from PhDs of world-renowned universities and industry professionals with decades of real-world experience.</p>
+    </div>
+    <div class="experts-grid">
+
+      <!-- Avatar 1 — navy blue tones -->
+      <div class="expert-card reveal">
+        <div class="expert-img">
+          <svg class="faculty-avatar" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="200" height="200" fill="#0D1B4B"/>
+            <circle cx="100" cy="78" r="38" fill="#1a2d6e"/>
+            <ellipse cx="100" cy="170" rx="58" ry="46" fill="#1a2d6e"/>
+            <circle cx="100" cy="74" r="30" fill="#2d4190"/>
+            <!-- face details -->
+            <circle cx="88" cy="70" r="4" fill="#0D1B4B"/>
+            <circle cx="112" cy="70" r="4" fill="#0D1B4B"/>
+            <path d="M88 88 Q100 96 112 88" stroke="#0D1B4B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- hair -->
+            <ellipse cx="100" cy="46" rx="30" ry="14" fill="#0a1232"/>
+            <!-- collar -->
+            <path d="M72 148 L100 135 L128 148" fill="#F5A623" opacity="0.9"/>
+          </svg>
+          <div class="expert-overlay">
+            <div class="e-links">
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              <a href="#" aria-label="Research"><i class="fa-solid fa-microscope"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="expert-info">
+          <h4>Dr. Ahmad Karimi</h4>
+          <span>Head of Computer Science</span>
+          <p>PhD MIT &middot; 20+ Years Experience</p>
+        </div>
+      </div>
+
+      <!-- Avatar 2 — gold/amber tones -->
+      <div class="expert-card reveal">
+        <div class="expert-img">
+          <svg class="faculty-avatar" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="200" height="200" fill="#7c4d0a"/>
+            <circle cx="100" cy="78" r="38" fill="#9b6012"/>
+            <ellipse cx="100" cy="170" rx="58" ry="46" fill="#9b6012"/>
+            <circle cx="100" cy="74" r="30" fill="#c07c22"/>
+            <circle cx="88" cy="70" r="4" fill="#5a3a06"/>
+            <circle cx="112" cy="70" r="4" fill="#5a3a06"/>
+            <path d="M88 88 Q100 96 112 88" stroke="#5a3a06" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="100" cy="46" rx="30" ry="14" fill="#5a3a06"/>
+            <path d="M72 148 L100 135 L128 148" fill="#0D1B4B" opacity="0.9"/>
+          </svg>
+          <div class="expert-overlay">
+            <div class="e-links">
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              <a href="#" aria-label="Research"><i class="fa-solid fa-microscope"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="expert-info">
+          <h4>Prof. Omar Farooq</h4>
+          <span>Electrical Engineering Chair</span>
+          <p>PhD Cambridge &middot; 15+ Years Experience</p>
+        </div>
+      </div>
+
+      <!-- Avatar 3 — teal/green tones -->
+      <div class="expert-card reveal">
+        <div class="expert-img">
+          <svg class="faculty-avatar" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="200" height="200" fill="#0a4a40"/>
+            <circle cx="100" cy="78" r="38" fill="#0d6655"/>
+            <ellipse cx="100" cy="170" rx="58" ry="46" fill="#0d6655"/>
+            <circle cx="100" cy="74" r="30" fill="#1a8a72"/>
+            <circle cx="88" cy="70" r="4" fill="#063028"/>
+            <circle cx="112" cy="70" r="4" fill="#063028"/>
+            <path d="M88 88 Q100 96 112 88" stroke="#063028" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="100" cy="46" rx="30" ry="14" fill="#063028"/>
+            <!-- glasses -->
+            <circle cx="88" cy="70" r="9" fill="none" stroke="#F5A623" stroke-width="2"/>
+            <circle cx="112" cy="70" r="9" fill="none" stroke="#F5A623" stroke-width="2"/>
+            <line x1="97" y1="70" x2="103" y2="70" stroke="#F5A623" stroke-width="2"/>
+            <path d="M72 148 L100 135 L128 148" fill="#F5A623" opacity="0.9"/>
+          </svg>
+          <div class="expert-overlay">
+            <div class="e-links">
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              <a href="#" aria-label="Research"><i class="fa-solid fa-microscope"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="expert-info">
+          <h4>Dr. Imran Sheikh</h4>
+          <span>Research &amp; Innovation Lead</span>
+          <p>PhD Stanford &middot; 18+ Years Experience</p>
+        </div>
+      </div>
+
+      <!-- Avatar 4 — deep purple tones -->
+      <div class="expert-card reveal">
+        <div class="expert-img">
+          <svg class="faculty-avatar" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="200" height="200" fill="#2d1b5e"/>
+            <circle cx="100" cy="78" r="38" fill="#3d2580"/>
+            <ellipse cx="100" cy="170" rx="58" ry="46" fill="#3d2580"/>
+            <circle cx="100" cy="74" r="30" fill="#5535a8"/>
+            <circle cx="88" cy="70" r="4" fill="#1a0f38"/>
+            <circle cx="112" cy="70" r="4" fill="#1a0f38"/>
+            <path d="M88 88 Q100 96 112 88" stroke="#1a0f38" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="100" cy="46" rx="30" ry="14" fill="#1a0f38"/>
+            <!-- beard detail -->
+            <path d="M82 90 Q100 108 118 90" fill="#1a0f38" opacity="0.5"/>
+            <path d="M72 148 L100 135 L128 148" fill="#F5A623" opacity="0.9"/>
+          </svg>
+          <div class="expert-overlay">
+            <div class="e-links">
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              <a href="#" aria-label="Research"><i class="fa-solid fa-microscope"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="expert-info">
+          <h4>Dr. Zubair Hassan</h4>
+          <span>Applied Sciences Department</span>
+          <p>PhD Oxford &middot; 12+ Years Experience</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== TESTIMONIALS ======== -->
+  <section id="testimonials">
+    <div class="sec-header">
+      <span class="sec-tag">Student Voice</span>
+      <h2>What Our Students Say</h2>
+    </div>
+    <div class="t-wrapper">
+      <div class="t-track" id="tTrack">
+        <div class="t-card reveal">
+          <i class="fa-solid fa-quote-left t-quote"></i>
+          <p>"DUET transformed my career. The faculty are incredibly supportive and the lab facilities are world-class. I landed a job at a top tech firm within weeks of graduating."</p>
+          <div class="t-author">
+            <div class="t-avatar">AK</div>
+            <div><strong>Ali Khan</strong><span>BS Computer Science '23 &middot; Systems Ltd</span></div>
+          </div>
+        </div>
+        <div class="t-card reveal">
+          <i class="fa-solid fa-quote-left t-quote"></i>
+          <p>"The scholarship program made higher education possible for me. DUET doesn't just teach you — it empowers you. I'm now pursuing my PhD at a German university."</p>
+          <div class="t-author">
+            <div class="t-avatar">FR</div>
+            <div><strong>Fatima Raza</strong><span>BE Electrical '22 &middot; PhD Student, TU Berlin</span></div>
+          </div>
+        </div>
+        <div class="t-card reveal">
+          <i class="fa-solid fa-quote-left t-quote"></i>
+          <p>"Best decision of my life. The industry connections and internship opportunities DUET provided were unmatched. Highly recommend to every aspiring engineer."</p>
+          <div class="t-author">
+            <div class="t-avatar">MH</div>
+            <div><strong>Muhammad Haris</strong><span>BE Mechanical '23 &middot; Engro Corporation</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="t-nav">
+        <button class="t-btn" id="tPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-btn" id="tNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="Images/duet_logo-300x227.png" alt="DUET Logo" />
+        <p>Dawood University of Engineering &amp; Technology — building the engineers and innovators of tomorrow since 1962.</p>
+        <div class="f-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">About DUET</a></li>
+          <li><a href="#courses">Programs</a></li>
+          <li><a href="#experts">Faculty</a></li>
+          <li><a href="#registration">Admissions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#">BS Computer Science</a></li>
+          <li><a href="#">BE Electrical Engineering</a></li>
+          <li><a href="#">BE Civil Engineering</a></li>
+          <li><a href="#">BS Software Engineering</a></li>
+          <li><a href="#">BE Mechanical Engineering</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Get latest news about admissions, scholarships, and events.</p>
+        <div class="f-subscribe">
+          <input type="email" placeholder="Your email address" aria-label="Newsletter email" />
+          <button>Subscribe</button>
+        </div>
+        <div class="f-contact">
+          <p><i class="fa-solid fa-location-dot"></i> New M.A. Jinnah Road, Karachi</p>
+          <p><i class="fa-solid fa-phone"></i> +92 21 9926 0878</p>
+          <p><i class="fa-solid fa-envelope"></i> info@duet.edu.pk</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Dawood University of Engineering &amp; Technology. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Application submitted! We'll contact you soon.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
